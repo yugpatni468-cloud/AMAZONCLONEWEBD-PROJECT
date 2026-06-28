@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AMAZONCLONEWEBD-PROJECT/static/css/main.9e78b360.css",
+    "main.js": "/AMAZONCLONEWEBD-PROJECT/static/js/main.abf23659.js",
+    "static/js/453.38d69feb.chunk.js": "/AMAZONCLONEWEBD-PROJECT/static/js/453.38d69feb.chunk.js",
+    "index.html": "/AMAZONCLONEWEBD-PROJECT/index.html",
+    "main.9e78b360.css.map": "/AMAZONCLONEWEBD-PROJECT/static/css/main.9e78b360.css.map",
+    "main.abf23659.js.map": "/AMAZONCLONEWEBD-PROJECT/static/js/main.abf23659.js.map",
+    "453.38d69feb.chunk.js.map": "/AMAZONCLONEWEBD-PROJECT/static/js/453.38d69feb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e78b360.css",
+    "static/js/main.abf23659.js"
+  ]
+}
